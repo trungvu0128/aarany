@@ -10,7 +10,7 @@ const Stickers = () => {
   ];
 
   return (
-    <div style={{ position: 'fixed', inset: 0, pointerEvents: 'none', zIndex: 1, overflow: 'hidden' }}>
+    <div className="sticker-float" style={{ position: 'fixed', inset: 0, pointerEvents: 'none', zIndex: 1, overflow: 'hidden' }}>
       {stickers.map((s, i) => (
         <div key={i} className="animate-float" style={{
           position: 'absolute',
